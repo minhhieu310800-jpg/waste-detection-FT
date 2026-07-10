@@ -234,7 +234,7 @@ export default function App() {
             { value: "15", label: "Loại rác", icon: "🗂️" },
             { value: "YOLOv8s", label: "Mô hình", icon: "🧠" },
             { value: "6.093", label: "Ảnh train", icon: "🖼️" },
-            { value: "46%", label: "mAP50", icon: "📊" },
+            { value: "43%", label: "mAP50", icon: "📊" },
           ].map(({ value, label, icon }) => (
             <div key={label} style={styles.statCard}>
               <span style={styles.statIcon}>{icon}</span>
@@ -246,7 +246,7 @@ export default function App() {
       </main>
 
       <footer style={styles.footer}>
-        <p>WasteVision · YOLOv8 Waste Detection · Trường Đại học Sài Gòn · 2025</p>
+        <p>WasteVision · YOLOv8 Waste Detection · Trường Đại học Sài Gòn · 2026</p>
       </footer>
     </div>
   );
