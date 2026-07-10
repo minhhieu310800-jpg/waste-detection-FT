@@ -1,6 +1,6 @@
 import { useState, useRef } from "react";
 
-const API_URL = "https://waste-detection-api-dmbm.onrender.com"; // ✏️ đổi thành URL Render
+const API_URL = "https://unsightly-lived-polymer.ngrok-free.dev"; // ✏️ đổi thành URL Render
 
 const CLASS_COLORS = {
   "Aluminium foil": "#FF6B6B",
